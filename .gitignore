@@ -11,6 +11,8 @@ KMS
 .pytest_cache
 .ruff_cache
 *.exe
+.idea
+.idea/
 
 # Claude Code
 .claude/settings.local.json
